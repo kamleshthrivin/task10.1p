@@ -4,18 +4,7 @@ import "./Footer.css";
 const Footer = () => {
   return (
     <footer className="site-footer">
-      <div className="newsletter container">
-        <div className="newsletter-left">
-          <strong>SIGN UP FOR OUR DAILY INSIDER</strong>
-        </div>
-        <form
-          className="newsletter-right"
-          onSubmit={(e) => e.preventDefault()}
-        >
-          <input placeholder="Enter your email" />
-          <button type="submit">Subscribe</button>
-        </form>
-      </div>
+      {/* Removed duplicate newsletter block */}
 
       <div className="footer-main container">
         <div className="footer-col">

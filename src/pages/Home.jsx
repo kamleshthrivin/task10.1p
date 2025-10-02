@@ -3,6 +3,7 @@ import Header from "../components/Header";
 import Hero from "../components/Hero";
 import FeaturedSection from "../components/FeaturedSection";
 import Footer from "../components/Footer";
+import Newslettersignup from "../components/Newslettersignup"; // Make sure this is your newsletter form
 import { useNavigate } from "react-router-dom";
 import { signOut } from "firebase/auth";
 import { auth } from "../firebase";
@@ -10,7 +11,7 @@ import { auth } from "../firebase";
 export default function Home() {
   const navigate = useNavigate();
 
-  // Signout
+ 
   const handleSignOut = () => {
     signOut(auth).then(() => {
       localStorage.removeItem("auth");
@@ -18,7 +19,7 @@ export default function Home() {
     });
   };
 
-  // Articles data
+ 
   const featuredArticles = [
     {
       title: "Tech startup growth background with digital screens and analytics.",
@@ -49,7 +50,7 @@ export default function Home() {
     },
   ];
 
-  // Tutorials data
+  
   const featuredTutorials = [
     {
       title: "HTML",
@@ -66,7 +67,7 @@ export default function Home() {
       rating: 3,
     },
     {
-      title: "JavaCript",
+      title: "JavaScript",
       description: "It is used in the full stack",
       image:
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs4tOEjwgo-HNDRf2v01BFOw1hV7JEHyIm_Q&s",
@@ -82,11 +83,20 @@ export default function Home() {
       <main>
         <FeaturedSection title="Featured Articles" items={featuredArticles} />
         <FeaturedSection title="Featured Tutorials" items={featuredTutorials} />
+
+        {/* Newsletter Signup Component */}
+        <section className="newsletter-section">
+          <h2>Subscribe to our Newsletter</h2>
+          <Newslettersignup />
+        </section>
       </main>
 
       <Footer />
 
-      <button onClick={handleSignOut}>Sign Out</button>
+      {/* Sign Out Button */}
+      <button onClick={handleSignOut} style={{ margin: "20px" }}>
+        Sign Out
+      </button>
     </div>
   );
 }

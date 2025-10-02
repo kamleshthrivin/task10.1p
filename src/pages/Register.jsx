@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { createUserWithEmailAndPassword } from "firebase/auth";
 import { auth } from "../firebase";
-import "./Register.css"; // specific styles for register page
+import "./Register.css"; 
 
 export default function Register() {
   const [form, setForm] = useState({
@@ -32,7 +32,7 @@ export default function Register() {
 
     try {
       await createUserWithEmailAndPassword(auth, form.email, form.password);
-      navigate("/"); // after register, redirect to login
+      navigate("/"); 
     } catch (err) {
       setError(err.message || "Could not register");
     }

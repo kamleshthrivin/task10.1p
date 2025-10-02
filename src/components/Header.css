@@ -1,5 +1,5 @@
 .site-header {
-  background: #79a607e8; /* green bar */
+  background: #79a607e8;
   padding: 10px 20px;
 }
 
@@ -17,8 +17,8 @@
 }
 
 .search-box {
-  flex: 1; /* take remaining space */
-  margin: 0 20px; /* adds spacing between logo & button */
+  flex: 1; 
+  margin: 0 20px;
 }
 
 .search-input {
@@ -31,11 +31,11 @@
 .action-buttons {
   display: flex;
   align-items: center;
-  margin-left: 20px; /* push button away from search bar */
+  margin-left: 20px; 
 }
 
 .signout-btn {
-  background-color: #e63946; /* red */
+  background-color: #e63946; 
   color: white;
   border: none;
   padding: 8px 16px;
